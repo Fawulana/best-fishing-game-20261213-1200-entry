@@ -1,8 +1,8 @@
 # Emberfin Cove — One Day at the Lantern Dock
 
-![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
-![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Fawulana/best-fishing-game-20261213-1200-entry/rank.svg)
-![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Fawulana/best-fishing-game-20261213-1200-entry/reward.svg)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Fawulana/best-fishing-game-20261213-1200-entry/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Fawulana/best-fishing-game-20261213-1200-entry/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 An original, complete fishing game that plays offline in a desktop browser from
 static files — no build step, no network, no libraries. One canvas, one day:
